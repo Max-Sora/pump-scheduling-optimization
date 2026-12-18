@@ -1,0 +1,1 @@
+{"source":"synthetic","rho":1000,"g":9.81,"head_m":30,"eta":0.75,"step_h":1,"capacity_m3":400,"reserve_m3":80,"start_m3":200,"target_m3":200,"limit_m3h":85,"limit_kW":11.5}
